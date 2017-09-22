@@ -1,6 +1,6 @@
 # Installation
 
-Here we explain how to install PyFRAP and all required software. For PyFRAP to run, you need the following ingredients:
+Here we explain how to install PyFRAP and all required software. For PyFRAP to run, you need the following programs:
 
 1. A Python (Version 2.7) installation with all required packages installed
 2. Gmsh
@@ -27,14 +27,14 @@ to download Anaconda.
 ### Obtaining Anaconda <a name="Python"></a>
 
 PyFRAP is written in Python2.7. If you do not have a running Python installation yet, we highly recommend using *Ananconda*. 
-*Anaconda* is a Python distribution, bringing almost all packages that PyFRAP needs to run ( *PyQT*, *numpy*, *scipy* , *matplotlib* ,
-*colorama* ) in its default installation. *Anaconda* can be downloaded for all three major OSs [here](https://www.continuum.io/downloads). 
+*Anaconda* is a Python distribution, bringing almost all packages that PyFRAP needs to run (*PyQT*, *numpy*, *scipy* , *matplotlib*,
+*colorama*) in its default installation. *Anaconda* can be downloaded for all three major OSs [here](https://www.continuum.io/downloads). 
 
 ### Obtaining PyFRAP <a name="PyFRAP"></a>
 
 If you have *git* installed, you can download PyFRAP via:
 
-	git clone https://github.com/alexblaessle/PyFRAP
+	git clone https://github.com/mueller-lab/PyFRAP
 	
 You can also download PyFRAP using [this link](../archive/master.zip) (You will need to unzip the file).
 
