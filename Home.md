@@ -6,7 +6,7 @@ Fluorescence Recovery After Photobleaching (FRAP) is a microscopy-based techniqu
 bleaching the fluorescence of the molecules within this region. Over time, the fluorescence in the bleached ROI recovers, resulting in a recovery curve that can be exploited to 
 compute the rate of diffusion underlying this recovery.
 
-![FRAP_explanation](https://github.com/alexblaessle/PyFRAP/wiki/img/home/frap.png "FRAP explanation")
+![FRAP_explanation](https://github.com/mueller-lab/PyFRAP/wiki/img/home/frap.png "FRAP explanation")
 
 ## What is PyFRAP? <a name="PyFRAP"></a>
 
@@ -31,15 +31,15 @@ PyFRAP comes with a full image analysis and simulation toolbox. In particular, P
 
 In this wiki we explain how to
 
-- Properly [install](https://github.com/alexblaessle/PyFRAP/wiki/Installation) PyFRAP, 
-- Analyze your [first](https://github.com/alexblaessle/PyFRAP/wiki/FirstSteps) FRAP experiments with the PyFRAP GUI,
-- Use the PyFRAP package for scripting and running in the [command line](https://github.com/alexblaessle/PyFRAP/wiki/Scripting),
-- Use PyFRAP's ROI definition tool to define arbitrary [ROIs](https://github.com/alexblaessle/PyFRAP/wiki/ROI),
-- Use PyFRAP's meshing capabilities to optimize your tetrahedral [mesh](https://github.com/alexblaessle/PyFRAP/wiki/Meshing) to obtain optimal simulation results and construct geometries in PyFRAP. 
+- Properly [install](https://github.com/mueller-lab/PyFRAP/wiki/Installation) PyFRAP, 
+- Analyze your [first](https://github.com/mueller-lab/PyFRAP/wiki/FirstSteps) FRAP experiments with the PyFRAP GUI,
+- Use the PyFRAP package for scripting and running in the [command line](https://github.com/mueller-lab/PyFRAP/wiki/Scripting),
+- Use PyFRAP's ROI definition tool to define arbitrary [ROIs](https://github.com/mueller-lab/PyFRAP/wiki/ROI),
+- Use PyFRAP's meshing capabilities to optimize your tetrahedral [mesh](https://github.com/mueller-lab/PyFRAP/wiki/Meshing) to obtain optimal simulation results and construct geometries in PyFRAP. 
 
 ## Help? <a name="help"></a>
 
-Need help? Found a bug? Want to more about PyFRAP, FRAP? Don't hesitate to message <mueller-lab@tue.mpg.de> or use the [issue tracking system](https://github.com/alexblaessle/PyFRAP/issues).
+Need help? Found a bug? Want to more about PyFRAP, FRAP? Don't hesitate to message <mueller-lab@tue.mpg.de> or use the [issue tracking system](https://github.com/mueller-lab/PyFRAP/issues).
 
 
 
