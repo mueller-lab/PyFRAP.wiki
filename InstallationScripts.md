@@ -64,7 +64,7 @@ A good directory for installation compatible with proper running of PyFRAP is *C
 	- In PyFRAP, go to *Settings ->  Set Fiji Path -> Change*
 	- Select *ImageJ.exe* which should be located in *FolderContainingPyFRAP\pyfrp\executables\Fiji\ImageJ.exe*
 	- Click *Done*
-6. You can now run PyFRAP and analyze FRAP experiments. A tutorial on how to use PyFRAP's GUI to do so can be found [here](FirstSteps) .
+9. You can now run PyFRAP and analyze FRAP experiments. A tutorial on how to use PyFRAP's GUI to do so can be found [here](FirstSteps) .
 	
 Optional: If you want to use some of PyFRAP's more complicated meshing options, you will need to install openscad. 
 
