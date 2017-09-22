@@ -45,7 +45,7 @@ Optional: If you want to use some of PyFRAP's more complicated meshing options, 
 ### Windows
 
 ** In order for PyFRAP to run properly, you must ensure during the installation of all components to only select file paths that do not contain any spaces. 
-A good directory for installation compatible with proper running of PyFRAP is *C:\Users* 
+A good directory for installation compatible with proper running of PyFRAP is *C:\* 
 
 1. Install Anaconda (Python version 2.7) as described [here](Installation#Python) (in the Advanced Installation Options, check the *Add Anaconda to my PATH environment variable* option).
 2. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
