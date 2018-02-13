@@ -4,8 +4,7 @@ Here we explain how to install PyFRAP and all required software. For PyFRAP to r
 
 1. A Python (Version 2.7) installation with all required packages installed
 2. Gmsh
-3. Fiji
-4. PyFRAP
+3. PyFRAP
 
 PyFRAP can be installed in multiple ways depending on the user's needs. Here we provide two ways of installing PyFRAP for all three major operation systems (Windows, OSX, Linux):
 
@@ -34,8 +33,12 @@ PyFRAP is written in Python2.7. If you do not have a running Python installation
 
 If you have *git* installed, you can download PyFRAP via:
 
-	git clone https://github.com/mueller-lab/PyFRAP
+	git clone https://github.com/alexblaessle/PyFRAP
 	
 You can also download PyFRAP using [this link](../archive/master.zip) (You will need to unzip the file).
+
+PyFRAP is also available in the Python Package Index (PyPI). PyFRAP can be installed from PyPI via
+
+	pip install pyfrp
 
 

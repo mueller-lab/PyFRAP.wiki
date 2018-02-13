@@ -56,17 +56,9 @@ A good directory for installation compatible with proper running of PyFRAP is *C
 	- At the same time, in your PyFRAP installation directory, navigate to *FolderContainingPyFRAP\pyfrp\executables\gmsh\* (where *FolderContainingPyFRAP* is your PyFRAP installation directory).
 	- Copy *gmsh.exe* to the Scripts folder in the Anaconda installation folder.
 6. Run PyFRAP by double-clicking *runPyFRAP.bat*.
-7. Go to settings and adjust the path to gmsh.
-	- In PyFRAP, go to *Settings ->  Set Gmsh Path -> Change*
-	- Select *gmsh.exe* which should be located in *FolderContainingPyFRAP\pyfrp\executables\gmsh\gmsh.exe*
-	- Click *Done*
-8. Go to settings and adjust the path to Fiji.
-	- In PyFRAP, go to *Settings ->  Set Fiji Path -> Change*
-	- Select *ImageJ.exe* which should be located in *FolderContainingPyFRAP\pyfrp\executables\Fiji\ImageJ.exe*
-	- Click *Done*
-9. You can now run PyFRAP and analyze FRAP experiments. A tutorial on how to use PyFRAP's GUI to do so can be found [here](FirstSteps) .
+7. You can now run PyFRAP and analyze FRAP experiments. A tutorial on how to use PyFRAP's GUI to do so can be found [here](FirstSteps) .
 	
 Optional: If you want to use some of PyFRAP's more complicated meshing options, you will need to install openscad. 
 
-10. Download and install openscad from [here](http://www.openscad.org/downloads.html).
-11. In PyFRAP, go to settings and adjust the path (*FolderContainingPyFRAP\pyfrp\executables\openscad\openscad.exe*).
+8. Download and install openscad from [here](http://www.openscad.org/downloads.html).
+9. In PyFRAP, go to settings and adjust the path (*FolderContainingPyFRAP\pyfrp\executables\openscad\openscad.exe*).
