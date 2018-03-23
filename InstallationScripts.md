@@ -1,16 +1,12 @@
 ## Installing PyFRAP (short version) <a name="short"></a>
 
-We provide an installation script for PyFRAP for each of the three major operating systems (OSX, Windows, Linux). This section describes how to 
-install PyFRAP using these scripts. This assumes that your computer does not have any specific python installations running. Moreover, it will automatically
-download Fiji and Gmsh. Note that the installation can take a while depending on the download speed of Gmsh and Fiji. Also note that to make use of some of 
-PyFRAP's meshing functionalities, you need to install and link openscad. For Linux users, openscad already gets installed using the following script.
+We provide an installation script for PyFRAP for each of the three major operating systems (Linux, OSX, Windows). This section describes how to install PyFRAP using these scripts. This assumes that your computer does not have any specific python installations running. Moreover, it will automatically download Gmsh. Note that the installation can take a while depending on the download speed. 
 
-It is important to execute the following steps exactly as described to guarentee a working PyFRAP installation. 
+It is important to execute the following steps exactly as described to guarantee a working PyFRAP installation. 
 
 ### Linux
 
-This describes how to install PyFRAP on Debian-based operating systems such as Ubuntu. Linux generally already comes with a Python installation so it is not 
-necessary to install Anaconda. The following instructions only work with a native Python installation.
+This describes how to install PyFRAP on Debian-based operating systems such as Ubuntu. Linux generally already comes with a Python installation, and it is therefore not necessary to install Anaconda. The following instructions only work with a native Python installation.
 
 1. Download PyFRAP as described [here](Installation#PyFRAP).
 2. Open a terminal and navigate to the folder containing PyFRAP.
@@ -30,7 +26,8 @@ sudo ./install_linux.sh
 
 Even though OSX comes with a Python installation, we highly recommend using Anaconda instead. The following instructions only work with Anaconda. 
 
-1. Install Anaconda (Python version 2.7) as described [here](Installation#Python).
+1. Install the Java Development Kit (download jdk-8u161-macosx-x64.dmg from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+1. Install Anaconda version 4.4.0 to obtain Python 2.7 (download Anaconda2-4.4.0-MacOSX-x86_64.pkg from https://repo.continuum.io/archive/)
 2. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
 3. In Finder, navigate to your PyFRAP folder.
 4. Double-click on *install_osx.command* (you might need to press *Control* meanwhile, or *allow apps from anywhere*, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
