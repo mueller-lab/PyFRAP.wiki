@@ -35,8 +35,8 @@ sudo xcodebuild -license accept
 4. Type your administrator password and hit enter.
 5. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
 6. In Finder, navigate to your PyFRAP folder.
-7. Simultaneously press *Control* and double-click on *install_osx.command* (to *allow apps from anywhere*, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
-8. Run PyFRAP simultaneously pressing *Control* and double-clicking *runPyFRAP.command* (to *allow apps from anywhere*, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
+7. Simultaneously press *Control* and double-click on *install_osx.command* (to allow apps from anywhere, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
+8. Run PyFRAP simultaneously pressing *Control* and double-clicking *runPyFRAP.command* (to allow apps from anywhere, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
 6. You can now run PyFRAP and analyze FRAP experiments. A tutorial on how to use PyFRAP's GUI to do so can be found [here](FirstSteps).
 
 Optional: If you want to use some of PyFRAP's more complicated meshing options, you will need to install openscad. 
