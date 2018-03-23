@@ -2,10 +2,11 @@
 
 Here we explain how to install PyFRAP and all required software. For PyFRAP to run, you need the following programs:
 
-1. A Python (Version 2.7) installation with all required packages installed
-2. Gmsh
-3. The Java Development Kit
-4. PyFRAP
+1. The Java Development Kit
+2. A Python (Version 2.7) installation with all required packages installed
+3. PyFRAP
+4. Gmsh
+
 
 PyFRAP can be installed in multiple ways depending on the user's needs. Here we provide two ways of installing PyFRAP for all three major operation systems (Windows, OSX, Linux):
 
