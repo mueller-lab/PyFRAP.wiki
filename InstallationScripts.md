@@ -1,6 +1,6 @@
 ## Installing PyFRAP (short version) <a name="short"></a>
 
-We provide an installation script for PyFRAP for each of the three major operating systems (Linux, OSX, Windows). This section describes how to install PyFRAP using these scripts. This assumes that your computer does not have any specific python installations running. Moreover, it will automatically download Gmsh. Note that the installation can take a while depending on the download speed. 
+We provide PyFRAP installation scripts for the three major operating systems Linux, OSX, and Windows. This section describes how to install PyFRAP using these scripts. This assumes that your computer does not have any specific python installations running. Moreover, it will automatically download Gmsh. Note that the installation can take a while depending on the download speed. 
 
 It is important to execute the following steps exactly as described to guarantee a working PyFRAP installation. 
 
