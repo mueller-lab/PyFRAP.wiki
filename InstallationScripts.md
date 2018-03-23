@@ -27,7 +27,7 @@ sudo ./install_linux.sh
 Even though OSX comes with a Python installation, we highly recommend using Anaconda instead. The following instructions only work with Anaconda. 
 
 1. Install the Java Development Kit (download jdk-8u161-macosx-x64.dmg from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html; double-click on the downloaded jjdk-8u161-macosx-x64.dmg for installation).
-2. Install Anaconda version 4.4.0 to obtain Python 2.7 (download Anaconda2-4.4.0-MacOSX-x86_64.pkg from https://repo.continuum.io/archive/).
+2. Install Anaconda version 4.4.0 to obtain Python 2.7 (download Anaconda2-4.4.0-MacOSX-x86_64.pkg from https://repo.continuum.io/archive/; double-click on the downloaded Anaconda2-4.4.0-MacOSX-x86_64.pkg for installation).
 3. If you have not yet accepted the Xcode license agreement on your computer, open a terminal (can be found in Applications/Utilities/Terminal) and type
 ```bash
 sudo xcodebuild -license accept
