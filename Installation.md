@@ -13,5 +13,3 @@ PyFRAP can be installed in multiple ways depending on the user's needs. Here we 
 - A detailed description on how to install all packages [manually](InstallationAdvanced). These instructions are suitable for users who are familiar with Python and probably already have a working Python installation running. 
 
 In general we recommend using PyFRAP with Ubuntu Linux, since PyFRAP proves to be the easiest to install and use under this OS.
-
----
