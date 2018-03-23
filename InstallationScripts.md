@@ -27,11 +27,16 @@ sudo ./install_linux.sh
 Even though OSX comes with a Python installation, we highly recommend using Anaconda instead. The following instructions only work with Anaconda. 
 
 1. Install the Java Development Kit (download jdk-8u161-macosx-x64.dmg from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-1. Install Anaconda version 4.4.0 to obtain Python 2.7 (download Anaconda2-4.4.0-MacOSX-x86_64.pkg from https://repo.continuum.io/archive/)
-2. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
-3. In Finder, navigate to your PyFRAP folder.
-4. Double-click on *install_osx.command* (you might need to press *Control* meanwhile, or *allow apps from anywhere*, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
-5. Run PyFRAP by double-clicking *runPyFRAP.command* (you might need to press *Control* meanwhile, or *allow apps from anywhere*, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
+2. Install Anaconda version 4.4.0 to obtain Python 2.7 (download Anaconda2-4.4.0-MacOSX-x86_64.pkg from https://repo.continuum.io/archive/)
+3. If you have not yet accepted the Xcode license agreement on your computer, open a terminal (can be found in Applications/Utilities/Terminal) and type
+```bash
+sudo xcodebuild -license accept
+```	
+4. Type your administrator password and hit enter.
+5. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
+6. In Finder, navigate to your PyFRAP folder.
+7. Simultaneously press *Control* and double-click on *install_osx.command* (to *allow apps from anywhere*, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
+8. Run PyFRAP simultaneously pressing *Control* and double-clicking *runPyFRAP.command* (to *allow apps from anywhere*, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
 6. You can now run PyFRAP and analyze FRAP experiments. A tutorial on how to use PyFRAP's GUI to do so can be found [here](FirstSteps).
 
 Optional: If you want to use some of PyFRAP's more complicated meshing options, you will need to install openscad. 
@@ -41,8 +46,7 @@ Optional: If you want to use some of PyFRAP's more complicated meshing options, 
 
 ### Windows
 
-In order for PyFRAP to run properly, you must ensure during the installation of all components to only select file paths that do not contain any spaces. 
-A good directory for installation compatible with proper running of PyFRAP is *C:\FRAP* 
+In order for PyFRAP to run properly, you must ensure during the installation of all components to only select file paths that do not contain any spaces. A good directory for installation compatible with proper running of PyFRAP is *C:\FRAP* 
 
 1. Install Anaconda (Python version 2.7) as described [here](Installation#Python) (in the Advanced Installation Options, check the *Add Anaconda to my PATH environment variable* option).
 2. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
