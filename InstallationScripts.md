@@ -8,7 +8,7 @@ It is important to execute the following steps exactly as described to guarantee
 
 This describes how to install PyFRAP on Debian-based operating systems such as Ubuntu. Linux generally already comes with a Python installation, and it is therefore not necessary to install Anaconda. The following instructions only work with a native Python installation.
 
-1. Download PyFRAP as described [here](Installation#PyFRAP).
+1. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
 2. Open a terminal and navigate to the folder containing PyFRAP.
 3. Type
 
