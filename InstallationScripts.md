@@ -35,8 +35,8 @@ sudo xcodebuild -license accept
 4. Type your administrator password and hit enter.
 5. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
 6. In Finder, navigate to your PyFRAP folder.
-7. Simultaneously press *Control* and double-click on *install_osx.command* (to allow apps from anywhere, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
-8. Run PyFRAP simultaneously pressing *Control* and double-clicking *runPyFRAP.command* (to allow apps from anywhere, see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
+7. Simultaneously press *Control* and click on *install_osx.command* to open (to allow apps from anywhere; see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
+8. Run PyFRAP by simultaneously pressing *Control* and clicking *runPyFRAP.command* to open (to allow apps from anywhere; see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
 6. You can now run PyFRAP and analyze FRAP experiments. A tutorial on how to use PyFRAP's GUI to do so can be found [here](FirstSteps).
 
 Optional: If you want to use some of PyFRAP's more complicated meshing options, you will need to install openscad. 
@@ -50,13 +50,14 @@ In order for PyFRAP to run properly, you must ensure during the installation of 
 
 1. Install the Java Development Kit (for 64-bit systems: download jdk-8u161-windows-x64.exe from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html; double-click on the downloaded jdk-8u161-windows-x64.exe for installation).
 2. Install Anaconda version 4.4.0 to obtain Python 2.7 (download Anaconda2-4.4.0-Windows-x86_64.exe from https://repo.continuum.io/archive/; double-click on the downloaded Anaconda2-4.4.0-Windows-x86_64.exe for installation; in the Advanced Installation Options, check the *Add Anaconda to my PATH environment variable* option).
-3. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
-4. In explorer, navigate to your PyFRAP folder.
-5. Double-click on *install_win.bat*.
-6. Run PyFRAP by double-clicking *runPyFRAP.bat*.
-7. You can now run PyFRAP and analyze FRAP experiments. A tutorial on how to use PyFRAP's GUI to do so can be found [here](FirstSteps) .
+3. Download the Microsoft Visual C++ Compiler for Python 2.7 from https://www.microsoft.com/en-us/download/details.aspx?id=44266 and install the program.
+4. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
+5. In explorer, navigate to your PyFRAP folder.
+6. Double-click on *install_win.bat*.
+7. Run PyFRAP by double-clicking *runPyFRAP.bat*.
+8. You can now run PyFRAP and analyze FRAP experiments. A tutorial on how to use PyFRAP's GUI to do so can be found [here](FirstSteps) .
 	
 Optional: If you want to use some of PyFRAP's more complicated meshing options, you will need to install openscad. 
 
-8. Download and install openscad from [here](http://www.openscad.org/downloads.html).
-9. In PyFRAP, go to settings and adjust the path (*FolderContainingPyFRAP\pyfrp\executables\openscad\openscad.exe*).
+9. Download and install openscad from [here](http://www.openscad.org/downloads.html).
+10. In PyFRAP, go to settings and adjust the path (*FolderContainingPyFRAP\pyfrp\executables\openscad\openscad.exe*).
