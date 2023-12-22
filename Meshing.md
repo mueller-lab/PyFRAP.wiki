@@ -139,7 +139,7 @@ See also [this example.](https://github.com/alexblaessle/PyFRAP/blob/master/exam
 
 ### Creating a cylindrical geometry
 
-A simple 3-dimensional geometry is a cylinder. To create a cylinder, simple type
+A simple 3-dimensional geometry is a cylinder. To create a cylinder, simply type
 
 
 ```python
@@ -220,7 +220,7 @@ First, we create a geometry with default ROIs:
 
 ### ROI refinement
 
-We can easily create mesh just describing an ROI and then merge it into the main geometry. We first generate a mesh file
+We can easily create a mesh just describing an ROI and then merge it into the main geometry. We first generate a mesh file
 for a particular ROI:
 
 ```python
