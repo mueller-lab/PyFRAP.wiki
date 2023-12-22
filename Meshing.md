@@ -1,8 +1,8 @@
 One of PyFRAP's strength is its flexibility with the experiment geometry. PyFRAP's geometry and meshing functionalities combined with Gmsh allow you to model pretty much any 
 two- and three-dimensional geometry. 
 
-Here we explain how to use make use of PyFRAP's geometrical capabilities. Some of PyFRAP's functionalities are integrated in PyFRAP's GUI. [Here](#GeoGUI) we explain how to make use of
-them. PyFRAP's python modules are more powerful. [Here](#GeoScript) we describe how to create and mesh geometries using PyFRAP as a scripted tool. 
+Here we explain how to use make use of PyFRAP's geometrical capabilities. Some of PyFRAP's functionalities are integrated in PyFRAP's GUI. Below, we explain how to make use of
+them. PyFRAP's python modules are more powerful. Further below, we describe how to create and mesh geometries using PyFRAP as a scripted tool. 
 
 ## A few words on geometries and meshing in PyFRAP
 
@@ -11,13 +11,12 @@ PyFRAP uses Gmsh, a powerful meshing toolbox, as a backend for geometries and me
 ### The general idea behind PyFRAP's geometry specification
 
 PyFRAP's geometries are defined in *.geo* files that follow Gmsh's notation. PyFRAP can read and write *.geo* files and load them into python objects for plotting and parameter 
-specification, however, ultimately, the file that specifies the final geometry is the one specified in the *.geo* file. If you want to learn more about this, please refer to [this](#GeoScript) 
-section. 
+specification, however, ultimately, the file that specifies the final geometry is the one specified in the *.geo* file. If you want to learn more about this, please see below.
 
 ### The general idea behind PyFRAP's mesh specification
 
 Even though PyFRAP has its own mesh class, the main property of the mesh are defined in the *.geo* file that also specifies the geometry. PyFRAP simply reads and writes this file and 
-then executes Gmsh on it. Please refer to [this](#GeoScript) section and the [Gmsh manual](http://gmsh.info/doc/texinfo/gmsh.html) for further information
+then executes Gmsh on it. Please read the section below and the [Gmsh manual](http://gmsh.info/doc/texinfo/gmsh.html) for further information.
 
 ---
 
