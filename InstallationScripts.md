@@ -1,6 +1,6 @@
 ## Installing PyFRAP (short version) <a name="short"></a>
 
-We provide PyFRAP installation scripts for the three major operating systems Linux, OSX, and Windows. This section describes how to install PyFRAP using these scripts. This assumes that your computer does not have any specific python installations running. Moreover, it will automatically download Gmsh. Note that the installation can take a while depending on the download speed. 
+We provide PyFRAP installation scripts for the three major operating systems Linux, OSX, and Windows. This section describes how to install PyFRAP using these scripts. This assumes that your computer does not have any specific Python installation running. Moreover, it will automatically download Gmsh. Note that the installation can take a while depending on the download speed. 
 
 It is important to execute the following steps exactly as described to guarantee a working PyFRAP installation. 
 
@@ -26,8 +26,8 @@ sudo ./install_linux.sh
 
 Even though OSX comes with a Python installation, we highly recommend using Anaconda instead. The following instructions only work with Anaconda. 
 
-1. Install the Java Development Kit (download jdk-8u161-macosx-x64.dmg from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html; double-click on the downloaded jjdk-8u161-macosx-x64.dmg for installation).
-2. Install Anaconda version 4.4.0 to obtain Python 2.7 (download Anaconda2-4.4.0-MacOSX-x86_64.pkg from https://repo.continuum.io/archive/; double-click on the downloaded Anaconda2-4.4.0-MacOSX-x86_64.pkg for installation).
+1. Install the Java Development Kit.
+2. Install Anaconda to obtain Python 3.
 3. If you have not yet accepted the Xcode license agreement on your computer, open a terminal (can be found in Applications/Utilities/Terminal) and type
 ```bash
 sudo xcodebuild -license accept
@@ -48,9 +48,9 @@ Optional: If you want to use some of PyFRAP's more complicated meshing options, 
 
 In order for PyFRAP to run properly, you must ensure during the installation of all components to only select file paths that do not contain any spaces. A good directory for installation compatible with proper running of PyFRAP is *C:\FRAP* 
 
-1. Install the Java Development Kit (for 64-bit systems: download jdk-8u161-windows-x64.exe from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html; double-click on the downloaded jdk-8u161-windows-x64.exe for installation).
-2. Install Anaconda version 4.4.0 to obtain Python 2.7 (download Anaconda2-4.4.0-Windows-x86_64.exe from https://repo.continuum.io/archive/; double-click on the downloaded Anaconda2-4.4.0-Windows-x86_64.exe for installation; in the Advanced Installation Options, check the *Add Anaconda to my PATH environment variable* option).
-3. Download the Microsoft Visual C++ Compiler for Python 2.7 from https://www.microsoft.com/en-us/download/details.aspx?id=44266 and install the program.
+1. Install the Java Development Kit.
+2. Install Anaconda to obtain Python 3 (in the Advanced Installation Options, check the *Add Anaconda to my PATH environment variable* option).
+3. Download the Microsoft Visual C++ Compiler for Python 3 from https://c2rsetup.officeapps.live.com/c2r/downloadVS.aspx?sku=community&channel=Release&version=VS2022&source=VSLandingPage&includeRecommended=true&cid=2030 and install the program.
 4. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
 5. In explorer, navigate to your PyFRAP folder.
 6. Double-click on *install_win.bat*.
