@@ -6,21 +6,19 @@ Here we describe how to install PyFRAP for custom installations for the three ma
 * [OSX](#OSX)
 * [Windows](#Windows)
 
-We also descri
-
 Moreover, we describe how to setup PyFRAP in [virtual environment](#VE). 
 
 PyFRAP can also be installed using *setuptools*. Details about different command line options can be found [here](#setup).
 
 ### Linux <a name="Linux"></a>	
 
-Generally, all Linux distributions come with a proper installation of Python2.7, so installing it will not be required. 
+Generally, all Linux distributions come with a proper installation of Python 3, so installing it will not be required. 
 
 If you are using a Debian-based Linux distribution such as Ubuntu, most of the packages that PyFRAP requires are in the package
 manager. So to install them, type (you will need *sudo* rights):
 	
 	
-	sudo apt-get install python-qt4
+	sudo apt-get install python-qt5
 	sudo apt-get install python-vtk
 	sudo apt-get install default-jdk
 	sudo apt-get install default-jre
@@ -38,7 +36,7 @@ This installation will automatically download *Gmsh* and link it to your PyFRAP 
 
 ### OSX	<a name="OSX"></a>	
 	
-Even though OSX comes with a native Python2.7 installation, we do not recommend using it. Either use *Anaconda* , see [here](Installation#Python) ,
+Even though OSX comes with a native Python 3 installation, we do not recommend using it. Either use *Anaconda* , see [here](Installation#Python) ,
 or *homebrew*, a great package manager for OSX. A good installation guide for Python via *homebrew* can be found 
 [here](http://docs.python-guide.org/en/latest/starting/install/osx/). 
 
@@ -55,7 +53,7 @@ Now we can install all other packages using either homebrew or pip.
 
 #### PyQT <a name="OSXPyQt"></a>	
 
-For PyFRAP's GUI, download and install PyQT4 and SIP by typing into the Terminal
+For PyFRAP's GUI, download and install PyQT5 and SIP by typing into the Terminal
 	
 	brew install sip
 	brew install pyqt
@@ -82,8 +80,7 @@ This installation will automatically download *Gmsh* and link it to your PyFRAP 
 	
 #### Pysparse
 
-For a better performance during the FRAP simulations we recommend using the *pysparse* package. Currently it seems that this package
-is corrupted in pip (might change in the next update), so building it from source is necessary. To do so, go [here](http://sourceforge.net/projects/pysparse/) and download the 
+For a better performance during the FRAP simulations we recommend using the *pysparse* package. Currently it seems that this package is corrupted in pip (might change in the next update), so building it from source is necessary. To do so, go [here](http://sourceforge.net/projects/pysparse/) and download the 
 latest version of pysparse. Unpack the downloaded file and go to the folder containing the unpacked files by typing
 
 	cd path/to/unpacked_files
@@ -97,18 +94,15 @@ Installation instructions for all additionally necessary packages can be found [
 
 ### Windows <a name="Windows"></a>
 
-Windows is not shipped with any version of Python2.7. Hence you must install it either using [Anaconda](Installation#Python) (recommended), or
-install Python and all packages manually. Most of the packages come with installers, however some packages might need some powershell
-commands. Here we guide you through the most basic steps:
+Windows is not shipped with any version of Python 3. Hence you must install it either using [Anaconda](Installation#Python) (recommended), or install Python and all packages manually. Most of the packages come with installers, however some packages might need some powershell commands. Here we guide you through the most basic steps:
 
 #### Python
 
-Download and install the current version of [Python 2.7x](https://www.python.org/download/releases/).
+Download and install the current version of [*Python 3*].
 
 #### PyQT
 
-Download and install the current version of [*PyQt4*](http://www.riverbankcomputing.co.uk/software/pyqt/download).
-The Windows installer will also install the required package SIP an all necessary QT libraries.
+Download and install the current version of [*PyQt5*]. The Windows installer will also install the required package SIP and all necessary QT libraries.
 
 #### Scipy-stack
 
@@ -170,10 +164,10 @@ needs some OS-specific preparations, we lead you through the setup for each OS s
 
 #### Setting up PyFRAP in a virtual environment in Linux
 
-PyFRAP relies on a few packages that cannot be installed in a *virtualenv*, such as *PyQT4* and *vtk*. To install 
+PyFRAP relies on a few packages that cannot be installed in a *virtualenv*, such as *PyQT5* and *vtk*. To install 
 these packages system-wide, type
 
-	sudo apt-get install python-qt4
+	sudo apt-get install python-qt5
 	sudo apt-get install python-vtk
 
 Moreover, PyFRAP uses *python-bioformats* to read microscope image data. This package is a wrapper of the [OME bioformats](http://www.openmicroscopy.org/bio-formats/)
@@ -189,10 +183,10 @@ You can now switch to your *virtualenv* via
 
 	source your_project/bin/activate
 
-We now need to link the installation of *PyQT4* and *vtk* to your *virtualenv*. via
+We now need to link the installation of *PyQT5* and *vtk* to your *virtualenv*. via
 
 	pip install vext.vtk
-	pip install vext.pyqt4
+	pip install vext.pyqt5
 	
 Now, we install 
 	
@@ -206,8 +200,8 @@ PyFRAP should be running now.
 PyFRAP uses *python-bioformats* to read microscope image data. This package is a wrapper of the [OME bioformats](http://www.openmicroscopy.org/bio-formats/)
 package written in Java and thus needs a *javabridge* to run. This requires a working java installation. If you already
 have a version of Java/JRE installed, ignore the following instructions. Go [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-to download and install the Java Development Kit (JDK). Compiling *javabridge* also requires the *Microsoft Visual C++ Compiler for Python 2.7*. 
-You can download and install it from [here](https://www.microsoft.com/en-us/download/details.aspx?id=44266).
+to download and install the Java Development Kit (JDK). Compiling *javabridge* also requires the *Microsoft Visual C++ Compiler for Python 3*. 
+You can download and install it from [here](https://c2rsetup.officeapps.live.com/c2r/downloadVS.aspx?sku=community&channel=Release&version=VS2022&source=VSLandingPage&includeRecommended=true&cid=2030).
 
 You can now switch to your *virtualenv* via
 
@@ -229,11 +223,10 @@ PyFRAP should be running now.
 
 PyFRAP uses *python-bioformats* to read microscope image data. This package is a wrapper of the [OME bioformats](http://www.openmicroscopy.org/bio-formats/)
 package written in Java and thus needs a *javabridge* to run. This requires a working java installation. If you already
-have a version of Java/JRE installed, ignore the following instructions. Go [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-to download and install the Java Development Kit (JDK). Compiling *javabridge* also requires the *Microsoft Visual C++ Compiler for Python 2.7*. 
-You can download and install it from [here](https://www.microsoft.com/en-us/download/details.aspx?id=44266).
+have a version of Java/JRE installed, ignore the following instructions. Download and install the Java Development Kit (JDK). Compiling *javabridge* also requires the *Microsoft Visual C++ Compiler for Python 3*. 
+You can download and install it from [here](https://c2rsetup.officeapps.live.com/c2r/downloadVS.aspx?sku=community&channel=Release&version=VS2022&source=VSLandingPage&includeRecommended=true&cid=2030).
 
-Installing PyQt4 and vtk into a *virtualenv* is quite cumbersome in OSX. It is easier to install these packages
+Installing PyQt5 and vtk into a *virtualenv* is quite cumbersome in OSX. It is easier to install these packages
 as described [here](#OSXPyQt) and [here](#OSXVTK) and then create a *virtualenv* via
 
 	virtualenv --system-site-packages your_project 
