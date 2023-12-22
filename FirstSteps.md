@@ -9,7 +9,7 @@ If you are using a terminal, *cd* to your PyFRAP directory and type
 
 	python pyfrp/PyFRAP.py
 
-If you are already in a python session, you can simply run 
+If you are already in a Python session, you can simply run 
 
 	import pyfrp
 	pyfrp.main()
@@ -43,7 +43,7 @@ Analyzing FRAP data with PyFRAP is straightforward, however requires the user to
 3. Simulation: Peform a reference simulation of the FRAP experiment.
 4. Fitting: Fit the reference simulation by scaling to the analyzed image data.
 
-Here we go through a standard work flow using a sample FRAP dataset of an experiment with injected Squint-GFP mRNA in a living zebrafish embryo. The dataset can be obtained from [here](http://people.tuebingen.mpg.de/mueller-lab/downloads/FRAP-test-data.zip ).
+Here we go through a standard work flow using a sample FRAP dataset of an experiment with injected Squint-GFP mRNA in a living zebrafish embryo. The dataset can be obtained from [here](http://people.tuebingen.mpg.de/mueller-lab/downloads/FRAP-test-data.zip).
 Download the test dataset and unzip it to the location of your preference. Make sure that you do not have any spaces in the filepath.
 
 ## Step 0: Know your data
@@ -65,10 +65,10 @@ In this tutorial we use a FRAP dataset of the morphogen Squint attached to GFP i
 fusion protein. Since the FRAP experiment is conducted over 50 minutes, a decent portion of the recovery observed during the experiment stems from newly produced proteins during the experiment.
 Moreover, we know that the experiment is conducted in a dome stage zebrafish embryo at roughly 40 microns depth. We will mention when these details become important during the analysis in the following tutorial.
 
-## Step 1: Setup project
+## Step 1: Setup Project
 
-PyFRAP comes with a hierarchical data structure. The root structure are *molecules*. *molecule* objects basically just collect
-FRAP experiments, called *embryos*, and then allows you to do statistical comparisons between all included experiments. 
+PyFRAP comes with a hierarchical data structure. The root structure are *molecules*. *molecule* objects collect
+FRAP experiments, called *embryos*, and allow you to do statistical comparisons between all included experiments. 
 
 To create a molecule, go to *File --> New Molecule*. You will then be asked to give your molecule a name, such as "sqtGFP_50pg_zebrafish".
 
@@ -135,7 +135,7 @@ When you are done with adjusting all settings, click *Done*.
 ## Step 4:  Setup Geometry
 
 One of PyFRAP's strengths is that it allows analyzing FRAP experiments in complex 3D geometries. PyFRAP comes with a few 
-presets, but is not limited to these. For custom geometries and more fancy geometry editing, please refer to [Meshing](here).
+presets, but is not limited to these. For custom geometries and more fancy geometry editing, please refer to [Meshing](https://github.com/mueller-lab/PyFRAP/wiki/Meshing).
 
 ### Step 4.1: Select Geometry
 
@@ -146,8 +146,8 @@ Click *Done*.
 
 ### Step 4.2 Edit Geometry
 
-After selecting a geometry, we can define the parameters crucial to the geometry in the *Edit Geometry* dialog. The dialog shows your current geometry on the right hand side and updates
-it as soon as you do changes on the left hand side. Note that this can be slightly slow when geometries become complicated.
+After selecting a geometry, we can define the parameters crucial to the geometry in the *Edit Geometry* dialog. The dialog shows your current geometry on the right-hand side and updates
+it as soon as you do changes on the left-hand side. Note that this can be slightly slow when geometries become complicated.
 PyFRAP takes your settings from the Step 3.2 and already adjusts most of the necessary settings,
 such as *imaging height*. For now, we do not have to do any changes, however, in detail, you can do the following settings
 
@@ -190,7 +190,7 @@ For now, we choose *Create default ROIs*. This opens a new dialog showing the fi
 
 By left-clicking on the image we can select a
 center of a circle. Another left-click will define the radius of the circle. Right-clicking will undo the previous step. One can then fine tune the selection using keyboard shortcuts:
-The arrow keys allow you to move the center and thus the circle in the respective region and Ctrl+Up/Down increases/decreases the radius. You can also set the parameters in the text fields on the left hand side of the dialog. For our dataset, we choose a center of *(256px,256px)* and a radius of roughly *223px*. 
+The arrow keys allow you to move the center, and thus the circle in the respective region, and Ctrl+Up/Down increases/decreases the radius. You can also set the parameters in the text fields on the left hand side of the dialog. For our dataset, we choose a center of *(256px,256px)* and a radius of roughly *223px*. 
 
 When clicking *done*, this will create a set of ROIs. The three most important of which are:
 
@@ -222,7 +222,7 @@ PyFRAP's simulation will not accurately represent the FRAP experiment and probab
 
 For now we choose a mesh element size of 17. This should be dense enough to approximate the FRAP experiment well while keeping the mesh at a reasonable size.
 
-WWe ignore all other fields and click *Done*. Meshing will take a few seconds and in the end provide us with an output of the current mesh statistics in the PyFRAP terminal.
+We ignore all other fields and click *Done*. Meshing will take a few seconds and in the end provide us with an output of the current mesh statistics in the PyFRAP terminal.
 
 ## Step 8: ROI indexing
 
@@ -295,11 +295,11 @@ When both ROIs are added, we also need to tell PyFRAP which reaction kinetics it
 *Fit Production*. Also, we select *Equalization* and *Fit Pinned* to account for an immobile fraction. It is good to try out different initial guesses for *D* to avoid getting stuck in 
 local minima during optimization, but for now we leave *x0(D) = 10*. 
 
-Moreover, we know that the degradation rate of Squint is roughly *0.0001 1/s* (Mueller, 2012). We can thus enter 0.0001 in the field *x0(degr)*. Since we did not select *Fit Degradation*, this value
+Moreover, we know that the degradation rate of Squint is roughly *0.0001 1/s* (Müller et al. 2012). We can thus enter 0.0001 in the field *x0(degr)*. Since we did not select *Fit Degradation*, this value
 will be kept fix during the fitting progess. In general, if the parameter is fixed ( *Fit Production* or *Fit Degradation* unchecked), PyFRAP will use the values provided via *x0* as fixed. Otherwise,
 the values given in *x0* serve as initial guesses and are subsequently varied during the fitting progress.
 
-For the optimization method we choose *Contrained Nelder-Mead*. 
+For the optimization method we choose *Constrained Nelder-Mead*. 
 
 ### Step 11.2: Pinning
 
@@ -321,7 +321,7 @@ is key to successful FRAP analysis.
 
 Click *Done*.
 
-If we are done with fitting, go to *Fitting --> Print fit results* to get a output of your FRAP results. The parameter *DOptMu* 
+If we are done with fitting, go to *Fitting --> Print fit results* to get an output of your FRAP results. The parameter *DOptMu* 
 describes the rate of diffusion in *um^2/s* obtained from your PyFRAP analysis. Going to *Fitting -> Plotting -> Plot Fit* will result in a plot like this:
 
 ![PyFRAPFitplot](img/firstSteps/17_fitPlotted.png  "PyFRAP GUI fit plot")
