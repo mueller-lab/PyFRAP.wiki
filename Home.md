@@ -36,7 +36,7 @@ In this wiki we explain how to
 
 ## Help? <a name="help"></a>
 
-Need help? Found a bug? Want to more about PyFRAP, FRAP? Don't hesitate to message <mueller-lab@tue.mpg.de> or use the [issue tracking system](https://github.com/mueller-lab/PyFRAP/issues).
+Need help? Found a bug? Want to more about PyFRAP, FRAP? Don't hesitate to message <patrick.mueller@uni-konstanz.de> or use the [issue tracking system](https://github.com/mueller-lab/PyFRAP/issues).
 
 
 
