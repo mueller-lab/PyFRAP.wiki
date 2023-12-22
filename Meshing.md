@@ -126,7 +126,7 @@ to obtain
 
 
 
-![simpleCircle](img/pyfrp_gmsh_geometry/addCircleByParameters.png "pyfrp_gmsh_geometry.addCircleByParameters")
+![simpleCircle](https://github.com/mueller-lab/PyFRAP/blob/crystal/docs/imgs/pyfrp_gmsh_geometry/addCircleByParameters.png "pyfrp_gmsh_geometry.addCircleByParameters")
 
 We can also simply call
 
