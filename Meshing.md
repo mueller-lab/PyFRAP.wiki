@@ -24,9 +24,9 @@ then executes Gmsh on it. Please read the section below and the [Gmsh manual](ht
 
 ## Geometries
 
-PyFRAP's GUI offers multiple ways to specify your experiments geometries. The most simple way it so select one of the preset geometries:
+PyFRAP's GUI offers multiple ways to specify your experiments geometries. The most simple way is to select one of the preset geometries:
 
-- zebrafishDomeStage: A zebrafish embryo at dome zebra
+- zebrafishDomeStage: A zebrafish embryo at dome stage
 - cylinder: A cylinder
 - cone: A frustum-like geometry
 - ball: A sphere.
@@ -126,7 +126,7 @@ to obtain
 
 
 
-![simpleCircle](img/pyfrp_gmsh_geometry_addCircleByParameters.png "pyfrp_gmsh_geometry.addCircleByParameters")
+![simpleCircle](img/pyfrp_gmsh_geometry/addCircleByParameters.png "pyfrp_gmsh_geometry.addCircleByParameters")
 
 We can also simply call
 
