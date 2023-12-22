@@ -20,9 +20,6 @@
 
 - [ROIs](ROI)
 - [Geometries and Meshing](Meshing)
-- [Analysis](Analysis)
-- [Simulation](Simulation)
-- [Fitting](Fitting)
 
 ### Scripting PyFRAP
 
