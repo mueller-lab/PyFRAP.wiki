@@ -158,7 +158,7 @@ A simple 3-dimensional geometry is a cylinder. To create a cylinder, simple type
 	d.draw()
 ```
 
-![simpleCylinder](img/pyfrp_gmsh_geometry_addCylinderByParameters.png "pyfrp_gmsh_geometry.addCylinderByParameters")
+![simpleCylinder](https://github.com/mueller-lab/PyFRAP/blob/crystal/docs/imgs/pyfrp_gmsh_geometry/addCylinderByParameters.png "pyfrp_gmsh_geometry.addCylinderByParameters")
 
 
 See also [this example.](https://github.com/alexblaessle/PyFRAP/blob/master/examples/geometryAndMeshing/createCylinderGeometry.py)
