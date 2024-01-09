@@ -33,7 +33,7 @@ Even though OSX comes with a Python installation, we highly recommend using Anac
 sudo xcodebuild -license accept
 ```	
 4. Type your administrator password and hit enter.
-5. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
+5. [Download](../archive/crystal.zip) and unzip PyFRAP to your computer.
 6. In Finder, navigate to your PyFRAP folder.
 7. Simultaneously press *Control* and click on *install_osx.command* to open (this allows running apps from anywhere; see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
 8. Run PyFRAP by simultaneously pressing *Control* and clicking *runPyFRAP.command* to open (this allows running apps from anywhere; see [here](https://support.apple.com/kb/ph18657?locale=en_US)).
@@ -51,7 +51,7 @@ In order for PyFRAP to run properly, you must ensure during the installation of 
 1. Install the Java Development Kit.
 2. Install Anaconda to obtain Python 3 (in the Advanced Installation Options, check the *Add Anaconda to my PATH environment variable* option).
 3. Download the Microsoft Visual C++ Compiler for Python 3 from https://c2rsetup.officeapps.live.com/c2r/downloadVS.aspx?sku=community&channel=Release&version=VS2022&source=VSLandingPage&includeRecommended=true&cid=2030 and install the program.
-4. [Download](../archive/master.zip) and unzip PyFRAP to your computer.
+4. [Download](../archive/crystal.zip) and unzip PyFRAP to your computer.
 5. In explorer, navigate to your PyFRAP folder.
 6. Double-click on *install_win.bat*.
 7. Run PyFRAP by double-clicking *runPyFRAP.bat*.
