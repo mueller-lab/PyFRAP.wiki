@@ -62,7 +62,7 @@ one selects the ROI describing the actual region of imaging.
 
 PyFRAP allows you to use any ROI for fitting simulation results to data analysis results, however not every ROI is a good choice for fitting. A good rule-of-thumb is: The more 
 I know about concentration in an ROI, the more suitable it is for fitting. That is, ROIs having the largest overlap with the imaging regions in general suit well, while ROIs
-that have a lot of [external pixels](linktoexternalpixels) or include a lot of mesh nodes that are filled with the [rim concentration](linktorimconcentration) prove to be
+that have a lot of external pixels or include a lot of mesh nodes that are filled with the rim concentration prove to be
 bad choices.
 
 In case of of the [default ROIs](#defaultROIs), the ROIs *Slice* and *Bleached Square* generally prove to be the best choice, since 
